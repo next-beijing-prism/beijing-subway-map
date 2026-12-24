@@ -88,7 +88,14 @@ engine.requestDraw(true)
 
 使用 HBuilderX 打开仓库根目录，运行到浏览器即可查看 `pages/subway-map/subway-map` 页面；页面通过 `@/engine/line-map-engine.js` 加载同一套引擎。
 
-## 致谢与许可
+## 许可协议
+
+- **源代码**（`engine/`、`demo/`、`pages/`、`scripts/`、`index.html` 等）：[Mozilla Public License 2.0](./LICENSE)（MPL-2.0）。
+- **地图数据**（`static/subway-data/`、`subway-data/`）：[Creative Commons Attribution-ShareAlike 4.0 International](./LICENSE-DATA)（CC BY-SA 4.0）。
+- 使用、修改或分发时请保留本仓库及上游来源的致谢；地图数据的衍生作品需以相同协议共享。
+- `static/data/china-emu-beijing.json` 为公开页面数据快照，仅用于数据核对，相关权利归原来源所有。
+
+## 致谢
 
 - 线路图绘制语言与几何组织参考 [BoyInTheSun/beijing-subway-routemap](https://github.com/BoyInTheSun/beijing-subway-routemap)（MPL-2.0 / CC BY-SA 4.0）；本仓库仅包含线路图 Canvas 引擎与地图数据，不包含动态运行图的时刻表及静态资源。
 - 历史数据管线曾参考 [Mick235711/Beijing-Subway-Tools](https://github.com/Mick235711/Beijing-Subway-Tools)，相关旧版脚本与中间文件已由当前引擎与数据替代。
