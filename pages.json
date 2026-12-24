@@ -6,14 +6,14 @@
 				"navigationStyle": "custom",
 				"navigationBarTitleText": "北京地铁线路图",
 				"enablePullDownRefresh": false,
-				"backgroundColor": "#0f1115"
+				"backgroundColor": "#f5f7fd"
 			}
 		}
 	],
 	"globalStyle": {
-		"navigationBarTextStyle": "white",
+		"navigationBarTextStyle": "black",
 		"navigationBarTitleText": "北京地铁",
-		"navigationBarBackgroundColor": "#0f1115",
-		"backgroundColor": "#0f1115"
+		"navigationBarBackgroundColor": "#f5f7fd",
+		"backgroundColor": "#f5f7fd"
 	}
 }

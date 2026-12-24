@@ -15,6 +15,6 @@
 <style>
 	/*每个页面公共css */
 	page {
-		background-color: #0f1115;
+		background-color: #f5f7fd;
 	}
 </style>
